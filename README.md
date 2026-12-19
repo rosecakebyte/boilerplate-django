@@ -4,6 +4,24 @@ A reusable Django boilerplate designed to get web application projects up and ru
 Original Guide for Django: https://docs.djangoproject.com/en/6.1/intro/tutorial01/
 This project uses `uv` for Python dependency management, Django for the web framework, and `python-dotenv` for environment variable management.
 
+## Run the code
+
+### Run database migrations
+
+```bash
+uv run python manage.py migrate
+```
+
+### Start the development server
+
+```bash
+uv run python manage.py runserver
+```
+
+Open the application:
+
+http://127.0.0.1:8000/
+
 ## Features
 
 - Fast Python environment setup with `uv`
@@ -106,31 +124,9 @@ source .venv/bin/activate
 
 You can also execute Python commands without activating the environment by using `uv run`.
 
-### 6. Start the Django project
-
-If a Django project has not already been created:
-
-```bash
-uv run django-admin startproject config .
-```
 
 The `config` directory contains the main Django settings, URL configuration, and application entry point.
 
-### 7. Run database migrations
-
-```bash
-uv run python manage.py migrate
-```
-
-### 8. Start the development server
-
-```bash
-uv run python manage.py runserver
-```
-
-Open the application:
-
-http://127.0.0.1:8000/
 
 ## Environment Variables
 
