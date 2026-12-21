@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "Running pre-push checks..."
+
+echo "Running Django tests..."
+uv run python manage.py test
+
+echo "All tests passed! Push allowed."
