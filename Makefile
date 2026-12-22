@@ -1,4 +1,4 @@
-.PHONY: hooks test lint format check
+.PHONY: hooks test lint format check security
 
 hooks:
 	chmod +x .githooks/*
@@ -15,3 +15,6 @@ format:
 
 check:
 	uv run python manage.py check
+
+security:
+	grype dir:. --fail-on high

@@ -6,6 +6,8 @@ This project uses `uv` for Python dependency management, Django for the web fram
 
 The Boilerplate considers githooks for the workflow. For documentation: https://git-scm.com/docs/githooks
 
+For security and scanning for vulnerabilities, grype is used.
+
 ## Run the code
 
 ### Run database migrations
@@ -41,6 +43,7 @@ Before getting started, make sure you have the following installed:
 - Python 3.12+
 - uv
 - Git
+- grype
 
 ### 1. Install uv
 
@@ -73,6 +76,18 @@ uv python list
 ```
 
 If uv is not recognized, see the Troubleshooting section.
+
+## Install grype
+
+```bash
+curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh \
+  | sudo sh -s -- -b /usr/local/bin
+```
+
+Verify:
+```bash
+grype version
+```
 
 ## Installation
 
