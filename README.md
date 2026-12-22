@@ -87,6 +87,7 @@ curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh \
 Verify:
 ```bash
 grype version
+grype db check
 ```
 
 ## Installation
