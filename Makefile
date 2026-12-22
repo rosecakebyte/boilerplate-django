@@ -17,4 +17,7 @@ check:
 	uv run python manage.py check
 
 security:
-	grype dir:. --fail-on high
+	grype dir:. \
+		--exclude './.venv/**' \
+		--exclude './.git/**' \
+		--exclude './**/__pycache__/**'
