@@ -367,6 +367,12 @@ Kill a port (proceed with caution)
 fuser -k 8000/tcp   # replace 8000 with port
 ```
 
+### Grype seems to "freeze" or take forever
+
+```bash
+grype db check
+```
+
 ## Development Workflow
 
 1. Clone the boilerplate.
