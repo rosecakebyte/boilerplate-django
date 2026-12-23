@@ -6,7 +6,7 @@ This project uses `uv` for Python dependency management, Django for the web fram
 
 The Boilerplate considers githooks for the workflow. For documentation: https://git-scm.com/docs/githooks
 
-For security and scanning for vulnerabilities, grype is used.
+For security and scanning for vulnerabilities, grype and syft is used.
 
 ## Run the code
 
