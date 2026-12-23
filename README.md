@@ -44,6 +44,7 @@ Before getting started, make sure you have the following installed:
 - uv
 - Git
 - grype
+- syft
 
 ### 1. Install uv
 
@@ -84,10 +85,21 @@ curl -sSfL https://raw.githubusercontent.com/anchore/grype/main/install.sh \
   | sudo sh -s -- -b /usr/local/bin
 ```
 
-Verify:
+Verify grype:
 ```bash
 grype version
 grype db check
+```
+
+## Install syft
+
+```bash
+curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin
+```
+
+Verify syft:
+```bash 
+syft version
 ```
 
 ## Installation
@@ -253,6 +265,27 @@ INSTALLED_APPS = [
 | `uv run python manage.py startapp core` | Create a Django application |
 | `uv run python manage.py test` | Run Django tests |
 | `uv run python manage.py check` | Check Django configuration |
+
+# Generate SBOM
+make sbom
+
+# Scan for vulnerabilities
+make security
+
+# Generate SBOM and scan with Grype
+make security-scan
+
+# Remove generated files
+make clean
+
+
+# Suggested Workflow:
+
+```bash
+make run
+make test
+make lint
+```
 
 ## Troubleshooting
 
