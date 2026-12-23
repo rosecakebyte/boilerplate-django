@@ -266,16 +266,16 @@ INSTALLED_APPS = [
 | `uv run python manage.py test` | Run Django tests |
 | `uv run python manage.py check` | Check Django configuration |
 
-# Generate SBOM
+### Generate SBOM
 make sbom
 
-# Scan for vulnerabilities
+### Scan for vulnerabilities
 make security
 
-# Generate SBOM and scan with Grype
+### Generate SBOM and scan with Grype
 make security-scan
 
-# Remove generated files
+### Remove generated files
 make clean
 
 
