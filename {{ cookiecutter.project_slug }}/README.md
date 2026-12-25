@@ -102,7 +102,15 @@ Verify syft:
 syft version
 ```
 
+# {{ cookiecutter.project_name }}
+
+{{ cookiecutter.description }}
+
 ## Installation
+
+```bash
+uv sync
+
 
 ### 1. Clone the repository
 
@@ -267,16 +275,24 @@ INSTALLED_APPS = [
 | `uv run python manage.py check` | Check Django configuration |
 
 ### Generate SBOM
+```bash
 make sbom
+```
 
 ### Scan for vulnerabilities
+```bash
 make security
+```
 
 ### Generate SBOM and scan with Grype
+```bash
 make security-scan
+```
 
 ### Remove generated files
+```bash
 make clean
+```
 
 
 # Suggested Workflow:

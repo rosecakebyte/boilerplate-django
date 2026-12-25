@@ -1,0 +1,9 @@
+{
+    "project_name": "My Django Project",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+    "author_name": "Your Name",
+    "description": "A Django application",
+    "python_version": "3.12",
+    "use_docker": "yes",
+    "use_grype": "yes"
+}
