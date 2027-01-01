@@ -4,7 +4,7 @@ A reusable Django project template powered by [Cookiecutter](https://cookiecutte
 
 This repository provides a standardized Django development environment with automated testing, linting, formatting, containerization, and security scanning.
 
-For more documentation on commands, go to: [{{ cookiecutter.project_slug }}/README.md](https://github.com/rosecakebyte/boilerplate-django/blob/master/%7B%7B%20cookiecutter.project_slug%20%7D%7D/README.md)
+For more documentation on commands, go to the directory: [{{ cookiecutter.project_slug }}/README.md](https://github.com/rosecakebyte/boilerplate-django/blob/master/%7B%7B%20cookiecutter.project_slug%20%7D%7D/README.md)
 
 ## Prerequisites
 
